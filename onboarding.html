@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Setup guide — Enhance Product Options</title>
+  <style>
+    body { max-width: 780px; margin: 0 auto; padding: 40px 24px 80px; color: #1f2937; font: 16px/1.7 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+    h1 { font-size: 30px; margin-bottom: 4px; }
+    h2 { font-size: 20px; margin-top: 32px; margin-bottom: 6px; color: #111827; }
+    p, li { margin: 0 0 10px; }
+    ol, ul { padding-left: 24px; }
+    code { background: #f1f5f9; padding: 2px 5px; border-radius: 4px; font-size: 14px; }
+    .note { background: #f8fafc; border-left: 4px solid #38bdf8; padding: 12px 16px; margin: 16px 0; }
+    a { color: #4338ca; }
+  </style>
+</head>
+<body>
+  <h1>Setup guide — Enhance Product Options</h1>
+  <p>Install the app, turn on its theme app extension, and publish your first customized product in a few minutes.</p>
+
+  <h2>1. Install the app</h2>
+  <ol>
+    <li>In Shopify admin, open <b>Apps → Enhance Product Options</b>.</li>
+    <li>Approve the requested permissions: <code>read_themes</code>, <code>write_products</code>, <code>write_files</code>, <code>write_publications</code> and <code>write_app_proxy</code>.</li>
+    <li>The app opens on its Dashboard. The <b>App Status</b> card shows which theme is live and whether the extension is active.</li>
+  </ol>
+
+  <h2>2. Turn on the theme app extension (required)</h2>
+  <ol>
+    <li>On the Dashboard, click <b>Open theme editor</b> in the <b>App embed</b> card.</li>
+    <li>In the theme editor, open <b>App embeds</b> from the left sidebar.</li>
+    <li>Find <b>Product Options</b> by Enhance Product Options and switch it <b>ON</b>.</li>
+    <li>Click <b>Save</b> in the top-right of the theme editor.</li>
+    <li>Return to the app and refresh it. <b>App embed</b> should now show <b>Active</b> for your live theme.</li>
+  </ol>
+  <div class="note">
+    The <b>App block (Optional)</b> is only needed if you want to reposition the options widget inside a product template. Add it from <b>Add block → Product Options</b> on a product template. Most stores do not need it.
+  </div>
+
+  <h2>3. Create your first option set</h2>
+  <ol>
+    <li>Open <b>Option sets</b> in the app and click <b>Create option set</b>.</li>
+    <li>Name the set, then click <b>Add option</b> and choose a type: dropdown, swatch, buttons, checkbox, text, number, textarea or HTML.</li>
+    <li>Add values. For each value you can set an extra charge, a badge, a swatch colour or image, and whether picking it swaps the product image.</li>
+    <li>Use the <b>Settings</b> area to set column width, placeholder, help text, tooltip and search behaviour. The <b>Live preview</b> panel mirrors the storefront.</li>
+    <li>Open the <b>Rules</b> tab to show or hide options based on earlier picks, and use the rule simulator to preview the result.</li>
+  </ol>
+
+  <h2>4. Attach the set to products and publish</h2>
+  <ol>
+    <li>Open the <b>Products</b> tab and select the products that should show this set.</li>
+    <li>Change the set status from <b>Draft</b> to <b>Active</b> and click <b>Save changes</b>.</li>
+    <li>Open one of the products on your storefront. Pick options: the displayed total updates, and the selections travel to the cart and order.</li>
+  </ol>
+
+  <h2>5. Preview before publishing</h2>
+  <p>Draft sets open a signed preview with add-to-cart disabled. Active sets open the real product URL so you can test the full cart and checkout flow.</p>
+
+  <h2>6. Optional: manage with Shopify Sidekick</h2>
+  <p>Ask Sidekick to list option sets, read a full configuration, create or duplicate a set, or stage edits such as adding values and rules. You stay in control — nothing is saved until you approve it in the app.</p>
+
+  <h2>Troubleshooting</h2>
+  <ul>
+    <li><b>Options don't appear:</b> confirm the app embed is ON and saved on the <b>Live</b> theme, the set is Active, and it is attached to that product.</li>
+    <li><b>Status says Inactive after turning the toggle on:</b> refresh the app page; the status is read from the theme files.</li>
+    <li><b>Theme editor shows an app block error:</b> check which app owns that block — other option apps use similar names. Our block is called <b>Product Options</b>.</li>
+    <li><b>Need help:</b> email <a href="mailto:enhance.product.options.epo@gmail.com">enhance.product.options.epo@gmail.com</a>.</li>
+  </ul>
+
+  <p><a href="https://m-abubakr1427.github.io/enhance-product-options-privacy/demo.mp4">Watch the short product demo</a></p>
+</body>
+</html>
